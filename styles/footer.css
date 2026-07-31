@@ -1,37 +1,46 @@
-
 /* ============================
       FOOTER
 ============================ */
 .faciais-footer {
-    /* background: linear-gradient(180deg, #50391b 0%, #0b2144 100%); */
-    /* background: linear-gradient(135deg, #2F261E 0%, #453526 100%); */
-    background: linear-gradient(90deg, #4e4036, #3f332b);
+    background: linear-gradient(135deg, #3a2f26 0%, #4e4036 50%, #3f332b 100%);
     color: #f1f5f9;
-    padding: 56px 5% 34px;
+    padding: 64px 5% 36px;
+    position: relative;
+}
+
+.faciais-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold-primary, #D4AF37), var(--gold-secondary, #C19A6B), var(--gold-primary, #D4AF37));
 }
 
 .faciais-center-footer {
-    max-width: 1200px;
+    max-width: var(--max-width, 1200px);
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1.1fr 1fr 0.9fr;
-    gap: 56px;
-    padding-bottom: 28px;
-    border-bottom: 1px solid rgba(146, 163, 187, 0.28);
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(146, 163, 187, 0.2);
 }
 
 .faciais-brand h2,
 .faciais-contact-col h2,
 .faciais-social-col h2 {
-    margin: 0 0 14px;
-    font-size: 26px;
+    margin: 0 0 16px;
+    font-size: 24px;
     color: #ffffff;
+    font-weight: 600;
 }
 
 .faciais-brand p {
     margin: 0;
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: 15px;
+    line-height: 1.7;
     color: #cdd7e4;
 }
 
@@ -40,67 +49,73 @@
     margin: 0;
     padding: 0;
     display: grid;
-    gap: 14px;
+    gap: 16px;
 }
 
 .faciais-contact-list li {
     display: grid;
-    grid-template-columns: 24px 1fr;
-    gap: 10px;
-    align-items: start;
+    grid-template-columns: 28px 1fr;
+    gap: 12px;
+    align-items: center;
     color: #d7e1ee;
     font-size: 15px;
-    line-height: 1.45;
+    line-height: 1.5;
 }
 
 .faciais-contact-icon {
-    color: #d8b15b;
-    font-weight: 700;
+    font-size: 16px;
 }
 
 .faciais-social-list {
     display: flex;
-    gap: 10px;
-    margin-bottom: 18px;
+    gap: 12px;
+    margin-bottom: 20px;
 }
 
 .faciais-social-list a {
-    width: 34px;
-    height: 34px;
-    border-radius: 999px;
-    background: rgba(148, 163, 184, 0.2);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.2);
     text-decoration: none;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: background-color 0.25s ease;
+    transition: all 0.3s ease;
+    color: #ffffff;
+    font-size: 18px;
 }
 
 .faciais-social-list a:hover {
-    background: rgba(216, 177, 91, 0.75);
+    background: rgba(212, 175, 55, 0.3);
+    border-color: var(--gold-primary, #D4AF37);
+    transform: translateY(-2px);
 }
 
 .faciais-social-list img {
-    width: 18px;
-    height: 18px;
+    width: 20px;
+    height: 20px;
     object-fit: contain;
+    filter: brightness(0) invert(1);
 }
 
 .faciais-social-col h3 {
-    margin: 8px 0 8px;
-    font-size: 18px;
+    margin: 12px 0 8px;
+    font-size: 17px;
     color: #ffffff;
+    font-weight: 600;
 }
 
 .faciais-social-col p {
     margin: 0;
     color: #d7e1ee;
-    font-size: 15px;
-    line-height: 1.55;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .faciais-central-final-footer {
-    max-width: 1200px;
+    max-width: var(--max-width, 1200px);
     margin: 0 auto;
     text-align: center;
     padding-top: 24px;
@@ -108,53 +123,47 @@
 
 .faciais-central-final-footer p {
     margin: 0;
-    color: #d8e2ef;
-    font-size: 14px;
+    color: rgba(216, 226, 239, 0.7);
+    font-size: 13px;
+    letter-spacing: 0.3px;
 }
 
 /* ============================
-      RESPONSIVIDADE
+      FOOTER RESPONSIVIDADE
 ============================ */
 @media (max-width: 1024px) {
-    .faciais-central-container {
-        margin-top: 210px;
-    }
-
-    .faciais-tratamento,
-    .faciais-central .faciais-tratamento:nth-of-type(even) {
-        grid-template-columns: 1fr;
-    }
-
-    .faciais-central .faciais-tratamento:nth-of-type(even) .faciais-img-tratamento,
-    .faciais-central .faciais-tratamento:nth-of-type(even) .faciais-info-tratamento {
-        order: initial;
-    }
-
     .faciais-center-footer {
-        grid-template-columns: 1fr;
-        gap: 32px;
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+    }
+
+    .faciais-brand {
+        grid-column: 1 / -1;
     }
 }
 
 @media (max-width: 768px) {
-    .faciais-central > h1 {
-        font-size: 34px;
+    .faciais-footer {
+        padding: 48px 5% 28px;
     }
 
-    .faciais-img-tratamento {
-        height: 220px;
+    .faciais-center-footer {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
     }
 
-    .faciais-info-tratamento h2 {
-        font-size: 22px;
+    .faciais-brand {
+        grid-column: auto;
     }
 
-    .faciais-info-tratamento p {
-        font-size: 15px;
+    .faciais-contact-list li {
+        justify-content: center;
+        grid-template-columns: auto auto;
     }
 
-    .faciais-numero-tratamento {
-        font-size: 34px;
+    .faciais-social-list {
+        justify-content: center;
     }
 
     .faciais-brand h2,

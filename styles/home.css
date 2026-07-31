@@ -1,20 +1,3 @@
-
-:root{
-
-    --gold-primary: #D4AF37;
-    --gold-secondary: #C19A6B;
-
-    --brown-dark: #5C4A3A;
-    --brown-soft: #8B7355;
-
-    --bg-light: #FAF8F5;
-    --bg-white: #FFFFFF;
-
-    --text-dark: #2C2C2C;
-
-}
-
-
 /* ============================
       HERO SECTION
 ============================ */
@@ -22,11 +5,9 @@
     height: 100vh;
     min-height: 100svh;
     width: 100%;
-    
-    /* background-image: linear-gradient(90deg, #4e4036, #3f332b), */
-    
-    background-image: linear-gradient(90deg, rgba(82, 74, 64, 0.7), rgba(60, 48, 40, 0.7)),
-    url("https://www.espacolindyce.com.br/site2019/wp-content/uploads/2019/04/banner002.jpg");    background-size: cover;
+    background-image: linear-gradient(135deg, rgba(60, 48, 40, 0.75), rgba(82, 74, 64, 0.65)),
+        url("https://www.espacolindyce.com.br/site2019/wp-content/uploads/2019/04/banner002.jpg");
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -38,10 +19,10 @@
 }
 
 .hero-overlay {
-    max-width: 1400px;
+    max-width: var(--max-width-wide, 1400px);
     width: min(1200px, 92vw);
     text-align: center;
-    padding: 36px 20px;
+    padding: 40px 24px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -51,146 +32,101 @@
 }
 
 .hero-title {
-    font-size: clamp(34px, 5.1vw, 70px);
+    font-size: clamp(36px, 5vw, 68px);
     font-weight: 700;
     color: #FFFFFF;
     letter-spacing: 1px;
-    text-shadow: 2px 4px 16px rgba(0, 0, 0, 0.55);
-    margin-bottom: 18px;
-    line-height: 1.06;
+    text-shadow: 2px 4px 20px rgba(0, 0, 0, 0.5);
+    margin-bottom: 16px;
+    line-height: 1.08;
     text-transform: uppercase;
 }
 
 .hero-entrelinha {
-    margin: -12px 0 14px;
-    font-size: clamp(13px, 1.05vw, 20px);
+    margin: -8px 0 14px;
+    font-size: clamp(13px, 1.1vw, 20px);
     font-weight: 500;
     color: #FFFFFF;
-    letter-spacing: 2px;
+    letter-spacing: 2.5px;
     text-transform: uppercase;
-    text-shadow: 1px 2px 10px rgba(0, 0, 0, 0.55);
-    margin-top: -20px;
+    text-shadow: 1px 2px 10px rgba(0, 0, 0, 0.5);
 }
 
 .hero-subtitle {
-    max-width: 1120px;
-    margin: 0 auto 34px;
-    font-size: clamp(18px, 2.2vw, 29px);
-    font-weight: 500;
-    color: #FFFFFF;
-    text-shadow: 1px 2px 10px rgba(0, 0, 0, 0.55);
-    line-height: 1.35;
-    letter-spacing: 0.2px;
+    max-width: 1000px;
+    margin: 16px auto 34px;
+    font-size: clamp(17px, 2vw, 26px);
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.95);
+    text-shadow: 1px 2px 10px rgba(0, 0, 0, 0.4);
+    line-height: 1.4;
+    letter-spacing: 0.3px;
     text-transform: uppercase;
-    width: 100%;
-    margin-top: 20px;
 }
 
 .hero-highlight {
-    color: #C6A25A;
+    color: var(--gold-primary, #D4AF37);
     font-weight: 700;
 }
 
 .hero-cta-whatsapp {
-
-display:inline-flex;
-align-items:center;
-justify-content:center;
-
-padding:14px 34px;
-
-border-radius:999px;
-
-background:#11B014;
-
-color:#fff;
-
-text-decoration:none;
-
-font-size:clamp(16px,1.35vw,22px);
-
-font-weight:700;
-
-transition:all .3s ease;
-
-box-shadow:0 10px 30px rgba(0,0,0,0.25);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 36px;
+    border-radius: var(--radius-full, 50px);
+    background: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-size: clamp(16px, 1.3vw, 20px);
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.35);
 }
-
-.hero-cta-whatsapp:hover{
-
-background:#0A9710;
-
-transform:translateY(-2px);
-
-box-shadow:0 14px 40px rgba(0,0,0,0.35);
-
-}
-
 
 .hero-cta-whatsapp:hover {
-    background: #0A9710;
+    background: #1da851;
+    transform: translateY(-3px);
+    box-shadow: 0 14px 40px rgba(37, 211, 102, 0.45);
 }
 
 .hero-address {
     margin-top: 24px;
-    font-size: clamp(15px, 1.3vw, 33px);
-    color: #FFFFFF;
-    text-shadow: 1px 2px 10px rgba(0, 0, 0, 0.55);
+    font-size: clamp(15px, 1.2vw, 20px);
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 1px 2px 10px rgba(0, 0, 0, 0.4);
     text-align: center;
-}
-
-.hero-overlay button {
-    padding: 18px 48px;
-    font-size: 16px;
-    font-weight: 600;
-    border: none;
-    background: linear-gradient(135deg, #D4AF37 0%, #C19A6B 100%);
-    color: #FFFFFF;
-    border-radius: 50px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    /* box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4); */
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-}
-
-.hero-overlay button:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
 }
 
 /* ============================
       QUEM SOMOS
 ============================ */
 .introducao-container {
-    background: linear-gradient(to bottom, #FAF8F5 0%, #FFFFFF 100%);
+    background: var(--bg-section-alt, linear-gradient(to bottom, #FAF8F5 0%, #FFFFFF 100%));
     display: flex;
     justify-content: center;
-    padding: 120px 5%;
-    /* background-color: #9b581e; */
+    padding: 100px 5%;
     align-items: center;
 }
 
 .introducao {
-    max-width: 1200px;
+    max-width: var(--max-width, 1200px);
     width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 80px;
+    gap: 64px;
     align-items: center;
-    /* align-items: center; */
-    /* background-color: #D4AF37; */
-    object-fit: contain;
 }
 
 .introducao-image {
     width: 100%;
     min-height: 420px;
-    max-height: 600px;
+    max-height: 560px;
     object-fit: cover;
     display: block;
-    border-radius: 20px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+    border-radius: var(--radius-lg, 20px);
+    box-shadow: var(--shadow-lg, 0 20px 60px rgba(0, 0, 0, 0.12));
     background-color: var(--brown-dark);
     object-position: 27% center;
 }
@@ -200,10 +136,10 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
 }
 
 .text-center h2 {
-    font-size: 48px;
+    font-size: clamp(32px, 4vw, 46px);
     font-weight: 700;
-    margin-bottom: 30px;
-    background: linear-gradient(135deg, #D4AF37 0%, #8B7355 100%);
+    margin-bottom: 24px;
+    background: linear-gradient(135deg, var(--gold-primary, #D4AF37) 0%, var(--brown-soft, #8B7355) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -211,58 +147,46 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
 }
 
 .text-center p {
-    font-size: 17px;
-    color: var(--brown-dark);
+    font-size: 16px;
+    color: var(--text-body, #5C4A3A);
     font-weight: 400;
     line-height: 1.8;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .text-center a {
     text-decoration: none;
-    margin-top: 30px;
-    padding: 16px 40px;
-    font-size: 15px;
+    margin-top: 24px;
+    padding: 14px 36px;
+    font-size: 14px;
     font-weight: 600;
-    border: 2px solid #D4AF37;
+    border: 2px solid var(--gold-primary, #D4AF37);
     background: transparent;
-    color: #D4AF37;
-    border-radius: 50px;
+    color: var(--gold-primary, #D4AF37);
+    border-radius: var(--radius-full, 50px);
     cursor: pointer;
     transition: all 0.3s ease;
     text-transform: uppercase;
     letter-spacing: 1.2px;
+    display: inline-block;
 }
 
 .text-center a:hover {
-    background: linear-gradient(135deg, #D4AF37 0%, #C19A6B 100%);
+    background: linear-gradient(135deg, var(--gold-primary, #D4AF37) 0%, var(--gold-secondary, #C19A6B) 100%);
     color: #FFFFFF;
     transform: translateY(-2px);
     box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
-}
-
-@media (max-width: 371px){
-
-    .text-center a{
-        width: 100%;
-        padding: 14px 20px;
-        font-size: 14px;
-        text-align: center;
-        letter-spacing: 1px;
-        display: inline-block;
-    }
-
+    border-color: transparent;
 }
 
 /* ============================
       PARALLAX DIVIDER
 ============================ */
 .container-imagem {
-    height: 400px;
+    height: 360px;
     width: 100%;
-    /* background-image: linear-gradient(rgba(44, 44, 44, 0.7), rgba(44, 44, 44, 0.6)), */
-    background-image: linear-gradient(90deg, rgba(92, 79, 67, 0.8), rgba(64, 54, 44, 0.8)),
-    url("https://www.espacolindyce.com.br/site2019/wp-content/uploads/2020/02/bg-parallax-home.jpg");
+    background-image: linear-gradient(135deg, rgba(92, 79, 67, 0.8), rgba(64, 54, 44, 0.8)),
+        url("https://www.espacolindyce.com.br/site2019/wp-content/uploads/2020/02/bg-parallax-home.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -270,19 +194,6 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     justify-content: center;
     align-items: center;
     position: relative;
-}
-
-.parallax-overlay {
-    text-align: center;
-    padding: 40px;
-}
-
-.parallax-overlay h2 {
-    font-size: 52px;
-    font-weight: 700;
-    color: #D4AF37;
-    text-shadow: 2px 4px 20px rgba(0, 0, 0, 0.5);
-    letter-spacing: 1px;
 }
 
 /* ============================
@@ -293,25 +204,20 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     display: flex;
     justify-content: center;
     padding: 80px 5%;
-    background: #FFFFFF;
+    background: var(--bg-white, #FFFFFF);
 }
 
 .container-nossos-servicos:nth-child(odd) {
-    background: #FAF8F5;
+    background: var(--bg-light, #FAF8F5);
 }
 
 .servicos {
-    max-width: 1200px;
+    max-width: var(--max-width, 1200px);
     width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 80px;
+    gap: 64px;
     align-items: center;
-    /* background-color: #8B7355; */
-}
-
-.servicos-reverse {
-    direction: ltr;
 }
 
 .servicos-image {
@@ -321,26 +227,21 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     aspect-ratio: 4 / 3;
     object-fit: cover;
     object-position: center;
-    border-radius: 20px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
-    transition: transform 0.5s ease;
+    border-radius: var(--radius-lg, 20px);
+    box-shadow: var(--shadow-lg, 0 20px 60px rgba(0, 0, 0, 0.12));
 }
-
-/* .servicos-image:hover {
-    transform: scale(1.08);
-} */
 
 .nossos-servicos {
     text-align: left;
-    padding: 40px;
+    padding: 32px;
 }
 
 .nossos-servicos h1,
 .nossos-servicos h2 {
-    font-size: 42px;
+    font-size: clamp(28px, 3vw, 40px);
     font-weight: 700;
-    margin-bottom: 30px;
-    background: linear-gradient(135deg, #D4AF37 0%, #8B7355 100%);
+    margin-bottom: 24px;
+    background: linear-gradient(135deg, var(--gold-primary, #D4AF37) 0%, var(--brown-soft, #8B7355) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -348,246 +249,63 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
 }
 
 .nossos-servicos p {
-    font-size: 17px;
-    color: var(--brown-dark);
+    font-size: 16px;
+    color: var(--text-body, #5C4A3A);
     font-weight: 400;
     line-height: 1.8;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
-.nossos-servicos a{
+.nossos-servicos a {
     display: inline-block;
     margin-top: 10px;
     padding: 14px 32px;
-
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
-
     text-decoration: none;
-
-    color: #8B7355;
-    border: 2px solid #D4AF37;
-
-    border-radius: 40px;
-
+    color: var(--brown-soft, #8B7355);
+    border: 2px solid var(--gold-primary, #D4AF37);
+    border-radius: var(--radius-full, 40px);
     background: transparent;
-
     transition: all 0.3s ease;
-
     letter-spacing: 0.5px;
 }
 
-.nossos-servicos a:hover{
-    background: linear-gradient(135deg, #D4AF37, #8B7355);
+.nossos-servicos a:hover {
+    background: linear-gradient(135deg, var(--gold-primary, #D4AF37), var(--brown-soft, #8B7355));
     color: white;
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+    border-color: transparent;
 }
-
-/* ============================
-      CONTATO
-============================ */
-.container-contato {
-    padding: 120px 5%;
-    background: linear-gradient(135deg, #FAF8F5 0%, #FFFFFF 100%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.text-contato {
-    text-align: center;
-    margin-bottom: 80px;
-}
-
-.text-contato h2 {
-    font-size: 48px;
-    font-weight: 700;
-    margin-bottom: 20px;
-    background: linear-gradient(135deg, #D4AF37 0%, #8B7355 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.text-contato p {
-    font-size: 19px;
-    color: var(--brown-dark);
-    font-weight: 400;
-}
-
-.container-form {
-    max-width: 1400px;
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-}
-
-.dados-form {
-    background: #FFFFFF;
-    padding: 50px;
-    border-radius: 24px;
-    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-    border: 1px solid rgba(212, 175, 55, 0.1);
-}
-
-.dados-form > div {
-    text-align: left;
-}
-
-.contact-icon {
-    width: 60px;
-    height: 60px;
-    border-radius: 16px;
-    background: linear-gradient(135deg, #D4AF37 0%, #C19A6B 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
-    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
-}
-
-.contact-icon .icon {
-    width: 28px;
-    height: 28px;
-    color: #FFFFFF;
-}
-
-.dados-form > div h2 {
-    font-size: 22px;
-    font-weight: 600;
-    margin-bottom: 12px;
-    color: #2C2C2C;
-}
-
-.dados-form > div p {
-    color: var(--brown-dark);
-    line-height: 1.8;
-    font-size: 16px;
-}
-
-.message-form {
-    background: #FFFFFF;
-    padding: 50px;
-    border-radius: 24px;
-    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
-    border: 1px solid rgba(212, 175, 55, 0.1);
-}
-
-.message-form h2 {
-    font-size: 32px;
-    font-weight: 700;
-    margin-bottom: 35px;
-    color: #2C2C2C;
-}
-
-.message-form label {
-    display: block;
-    font-weight: 600;
-    margin-bottom: 10px;
-    color: #2C2C2C;
-    font-size: 15px;
-}
-
-.message-form input,
-.message-form textarea {
-    width: 100%;
-    padding: 16px 20px;
-    border-radius: 12px;
-    border: 2px solid #E8E4DC;
-    margin-bottom: 24px;
-    font-family: 'Inter', sans-serif;
-    font-size: 15px;
-    transition: all 0.3s ease;
-    background: #FAF8F5;
-    color: #2C2C2C;
-}
-
-.message-form input:focus,
-.message-form textarea:focus {
-    outline: none;
-    border-color: #D4AF37;
-    background: #FFFFFF;
-    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.1);
-}
-
-.message-form textarea {
-    resize: vertical;
-    min-height: 140px;
-}
-
-.message-form button {
-    width: 100%;
-    padding: 18px 30px;
-    background: linear-gradient(135deg, #D4AF37 0%, #C19A6B 100%);
-    border: none;
-    color: #FFFFFF;
-    border-radius: 12px;
-    cursor: pointer;
-    margin-top: 10px;
-    font-weight: 600;
-    font-size: 16px;
-    transition: all 0.3s ease;
-    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-}
-
-.button-icon {
-    width: 20px;
-    height: 20px;
-}
-
-.message-form button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
-}
-
 
 /* ============================
       MASSOTERAPEUTA
 ============================ */
-
-.container-massoterapeuta{
-    background: #FAF8F5;
+.container-massoterapeuta {
+    background: var(--bg-light, #FAF8F5);
     width: 100%;
     padding: 96px 5%;
     display: flex;
-    /* flex-direction: ce; */
     justify-content: center;
     align-items: center;
 }
 
-.central-container-massoterapeuta{
-    /* width: min(1200px, 100%); */
-    width: 1120px;
-    /* background: #FFFFFF; */
-    border-radius: 20px;
-    /* border: 1px solid rgba(212, 175, 55, 0.18); */
-    /* box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08); */
-    /* padding: 30px; */
+.central-container-massoterapeuta {
+    width: min(1120px, 100%);
+    border-radius: var(--radius-lg, 20px);
     display: grid;
-    grid-template-columns: minmax(300px, 460px) 1fr;
-    gap: 32px;
+    grid-template-columns: minmax(280px, 440px) 1fr;
+    gap: 40px;
     align-items: center;
-    background: #FAF8F5;
 }
 
 .massoterapeuta-image-wrap {
-    border-radius: 16px;
+    border-radius: var(--radius-md, 16px);
     overflow: hidden;
     min-height: 420px;
     max-height: 520px;
-    /* border: 1px solid rgba(212, 175, 55, 0.2); */
-    overflow: hidden;
+    box-shadow: var(--shadow-md, 0 14px 40px rgba(0, 0, 0, 0.08));
 }
 
 .massoterapeuta-image-wrap img {
@@ -595,7 +313,6 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     height: 100%;
     display: block;
     object-fit: cover;
-    /* border-radius: 16px; */
 }
 
 .massoterapeuta-content {
@@ -607,59 +324,62 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     font-size: 12px;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1.6px;
-    color: #8B7355;
+    letter-spacing: 1.8px;
+    color: var(--brown-soft, #8B7355);
     margin-bottom: 14px;
 }
 
 .massoterapeuta-content h2 {
-    font-size: 36px;
-    line-height: 1.2;
-    margin-bottom: 16px;
-    color: #2C2C2C;
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.25;
+    margin-bottom: 18px;
+    color: var(--text-dark, #2C2C2C);
 }
 
 .massoterapeuta-content p {
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
-    color: var(--brown-dark);
+    color: var(--text-body, #5C4A3A);
     margin: 0;
 }
 
 .massoterapeuta-highlights {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 26px;
+    gap: 10px;
+    margin-top: 24px;
 }
 
 .massoterapeuta-highlights span {
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
-    color: #7D6240;
-    border: 1px solid #E8E4DC;
-    background: #FFFFFF;
-    padding: 8px 12px;
-    border-radius: 12px;
+    color: var(--brown-soft, #7D6240);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    background: var(--bg-white, #FFFFFF);
+    padding: 8px 14px;
+    border-radius: var(--radius-sm, 12px);
 }
 
 .massoterapeuta-cta {
-    margin-top: 26px;
+    margin-top: 28px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 12px 22px;
-    border-radius: 50px;
+    padding: 14px 28px;
+    border-radius: var(--radius-full, 50px);
     text-decoration: none;
     color: #FFFFFF;
     font-weight: 600;
-    letter-spacing: 0.2px;
-    background: #D4AF37;
-    transition: background 0.3s ease;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    background: linear-gradient(135deg, var(--gold-primary, #D4AF37), var(--gold-secondary, #C19A6B));
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
 }
 
 .massoterapeuta-cta:hover {
-    background: #C19A6B;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(212, 175, 55, 0.4);
 }
 
 /* ============================
@@ -676,10 +396,10 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
 }
 
 .video-local-center {
-    width: min(1200px, 100%);
+    width: min(var(--max-width, 1200px), 100%);
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 40px;
+    gap: 48px;
     align-items: center;
 }
 
@@ -691,192 +411,148 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: #D4AF37;
+    color: var(--gold-primary, #D4AF37);
     margin-bottom: 14px;
     font-weight: 700;
 }
 
 .video-local-texto h2 {
-    font-size: 44px;
+    font-size: clamp(28px, 3.5vw, 42px);
     line-height: 1.2;
     margin-bottom: 20px;
 }
 
 .video-local-texto p {
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
-    color: rgba(255, 255, 255, 0.9);
+    color: rgba(255, 255, 255, 0.85);
 }
 
 .video-local-player {
-    background: rgba(255, 255, 255, 0.07);
-    border: 1px solid rgba(212, 175, 55, 0.25);
-    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: var(--radius-lg, 20px);
     padding: 12px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
 }
 
 .video-local-player video {
     width: 100%;
     aspect-ratio: 16 / 9;
     display: block;
-    border-radius: 12px;
+    border-radius: var(--radius-sm, 12px);
     object-fit: cover;
     background: #000000;
 }
 
 /* ============================
-      LOCALIZAÇÃO
+      GALERIA CAROUSEL
 ============================ */
-.galeria{
+.galeria {
     display: flex;
     justify-content: center;
-    margin-top: 80px;
-    margin-bottom: 40px;
+    margin-top: 72px;
+    margin-bottom: 32px;
     align-items: center;
-    /* background-color: #2F261E; */
-    /* background-color: #0A9710; */
 }
 
-.container-central-galeria{
+.container-central-galeria {
     width: 100%;
     max-width: 1000px;
-    /* background-color: #2F261E; */
     display: flex;
+    align-items: center;
+    position: relative;
+    gap: 12px;
 }
 
-.carousel{
+.carousel {
     width: 100%;
+    min-width: 0;
     display: grid;
     gap: 1rem;
     overflow-x: auto;
     scroll-behavior: smooth;
-    anchor-name: --carousel;
     scroll-snap-type: x mandatory;
-    scroll-marker-group: after;
-    /* background-color: #11B014; */
-
     grid-auto-flow: column;
-
     grid-auto-columns: calc((100% - 2rem) / 3);
-
-    /* padding: 0 1rem; */
-    /* box-sizing: border-box; */
-    
+    scrollbar-width: none;
 }
 
-.carousel::scroll-marker-group{
-    display: flex;
-    justify-content: center;
-    gap: .5em;
-}
-
-.carousel::-webkit-scrollbar{
+.carousel::-webkit-scrollbar {
     display: none;
 }
 
-.carousel::scroll-button(right),
-.carousel::scroll-button(left){
-    content: "\f105";
-    font-family: "Font Awesome 6 Free";
-    font-weight: 900;
-    border: none;
-    background-color: #583f33;
-    font-size: 30px;
-    color: white;
-    height: 60px;
-    width: 60px;
+/* ============================
+      CAROUSEL BUTTONS
+============================ */
+.carousel-btn {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
     border-radius: 50%;
+    border: none;
+    background: rgba(88, 63, 51, 0.9);
+    color: #fff;
+    font-size: 20px;
     cursor: pointer;
-    position: fixed;
-    position-anchor: --carousel;
-    position-area: right center;
-    translate: -50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 0.3s ease, transform 0.2s ease, opacity 0.3s ease;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    z-index: 2;
 }
 
-.carousel::scroll-button(left){
-     content: "\f104";
-    font-family: "Font Awesome 6 Free";
-    font-weight: 900;
-
-    position-area: left center;
-    translate: 50%;
+.carousel-btn:hover {
+    background: var(--gold-primary, #D4AF37);
+    transform: scale(1.08);
 }
 
-.carousel::scroll-button(right):disabled,
-.carousel::scroll-button(left):disabled{
-    opacity: 0.5;
-    cursor: auto;
+.carousel-btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+    transform: none;
 }
 
+.carousel-btn:disabled:hover {
+    background: rgba(88, 63, 51, 0.9);
+}
 
-
-.card{
+.card {
     scroll-snap-align: start;
-    border-radius: 15px;
-    max-height: 420px;
+    border-radius: var(--radius-md, 15px);
+    max-height: 400px;
     width: 100%;
-    object-fit: cover;
-    object-position: center;
+    overflow: hidden;
 }
 
-.card img{
+.card img {
     width: 100%;
     height: 100%;
-    border-radius: 15px;
-    /* object-fit: cover;
-    object-position: center; */
-    /* transform: scale(0.9); */
+    border-radius: var(--radius-md, 15px);
+    object-fit: cover;
 }
 
-
-.card::scroll-marker{
-    content: '';
-    height: 1em;
-    width: 1em;
-    background-color: #5f5f5f;
-    border-radius: 50%;
+.card:hover img {
+    transform: scale(1.04);
 }
 
-.card::scroll-marker:target-current{
-    background-color: #583f33;
-}
-
-
-
-/* Mobile */
-@media (max-width: 900px){
-    .carousel{
-        grid-auto-columns: calc((100% - 1rem) / 2);
-    }
-}
-
-@media (max-width: 500px){
-    .carousel{
-        grid-auto-columns: 100%;
-        gap: .5rem;
-    }
-}
 /* ============================
       LOCALIZACAO
 ============================ */
 .container-localizacao {
     width: 100%;
     padding: 96px 5%;
-    background: #FAF8F5;
-    /* background-color: #f5f2ec; */
+    background: var(--bg-light, #FAF8F5);
     display: flex;
     justify-content: center;
 }
 
 .localizacao-center {
-    width: min(1200px, 100%);
+    width: min(var(--max-width, 1200px), 100%);
     display: grid;
     grid-template-columns: 1fr 1.1fr;
-    gap: 36px;
+    gap: 40px;
     align-items: center;
 }
 
@@ -884,303 +560,148 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
     font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: #8B7355;
+    color: var(--brown-soft, #8B7355);
     font-weight: 700;
     margin-bottom: 12px;
 }
 
 .localizacao-texto h2 {
-    font-size: 42px;
+    font-size: clamp(28px, 3.5vw, 42px);
     line-height: 1.2;
-    color: #2C2C2C;
+    color: var(--text-dark, #2C2C2C);
     margin-bottom: 18px;
 }
 
 .localizacao-texto p {
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
-    color: var(--brown-dark);
+    color: var(--text-body, #5C4A3A);
     margin: 0;
 }
 
 .localizacao-endereco {
-    margin-top: 16px;
+    margin-top: 16px !important;
     font-weight: 600;
-    color: #7D6240;
+    color: var(--brown-soft, #7D6240);
 }
 
 .localizacao-mapa {
-    background: #FFFFFF;
-    border-radius: 16px;
-    border: 1px solid rgba(212, 175, 55, 0.2);
+    background: var(--bg-white, #FFFFFF);
+    border-radius: var(--radius-md, 16px);
+    border: 1px solid var(--gold-border, rgba(212, 175, 55, 0.2));
     padding: 10px;
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+    box-shadow: var(--shadow-md, 0 14px 36px rgba(0, 0, 0, 0.08));
 }
 
 .localizacao-mapa iframe {
     width: 100%;
-    height: 420px;
+    height: 400px;
     border: 0;
-    border-radius: 12px;
+    border-radius: var(--radius-sm, 12px);
     display: block;
 }
 
-
-/* CONTAINER FINAL  *//* ============================
+/* ============================
       BANNER MASSOTERAPIA
 ============================ */
-
-.banner-massoterapia{
+.banner-massoterapia {
     width: 100%;
     min-height: 420px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background-color: #60544c;
-
+    background: linear-gradient(135deg, #5a4e45, #6b5d53);
     position: relative;
     overflow: hidden;
+    padding: 60px 5%;
 }
 
-
-.banner-conteudo{
-
-    width: min(1200px,100%);
+.banner-conteudo {
+    width: min(var(--max-width, 1200px), 100%);
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
-    gap: 40px;
+    gap: 48px;
     align-items: center;
 }
-.banner-frase{
+
+.banner-frase {
     position: relative;
     display: inline-block;
-    color: #e6dccf;
     max-width: 400px;
     width: 100%;
-    background-color: #60544c;
 }
 
-.banner-frase img{
-    width: 400px;
+.banner-frase img {
+    width: 100%;
+    max-width: 400px;
     height: 420px;
-    border-radius: 25%;
+    border-radius: var(--radius-lg, 20px);
     display: block;
-    /* -webkit-mask-image: radial-gradient(square, black 75%, transparent 100%); */
-    /* mask-image: radial-gradient(square, black 75%, transparent 100%); */
+    object-fit: cover;
 }
 
-/* máscara */
-.banner-frase::after{
+.banner-frase::after {
     content: "";
     position: absolute;
     inset: 0;
-    border-radius: 25%;
-    background: rgba(110, 97, 63, 0.45);
+    border-radius: var(--radius-lg, 20px);
+    background: rgba(90, 78, 69, 0.45);
 }
 
-/* frase */
-.banner-frase p{
+.banner-frase p {
     position: absolute;
-    bottom: 40%;
+    bottom: 36%;
     left: 20px;
-
+    right: 20px;
     color: #f5f5f5;
-    font-size: clamp(16px,2vw,20px);
+    font-size: clamp(16px, 2vw, 20px);
     font-style: italic;
-
     z-index: 2;
+    text-shadow: 1px 2px 8px rgba(0, 0, 0, 0.4);
 }
 
-.banner-texto h1{
-    font-size: clamp(30px,3vw,42px);
+.banner-texto h1 {
+    font-size: clamp(26px, 3vw, 40px);
     line-height: 1.3;
-    color: #e6dccf;
-    margin-bottom: 16px;
-    max-width: 560px;
-    width: 100%;
-}
-
-.banner-texto em{
-    font-style: italic;
-    color: #e6d2b5;
-
-}
-
-.banner-texto p{
     color: #f0e6d8;
-    font-size: 16px;
-    max-width: 420px;
-    margin-bottom: 24px;
+    margin-bottom: 16px;
+    max-width: 520px;
 }
 
-
-/* botão */
-
-.btn-agendar{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    padding:14px 26px;
-    background:#f0e6d8;
-    color:#81765b;
-    border-radius:40px;
-    text-decoration:none;
-    font-weight:600;
-    transition:all .3s ease;
-    box-shadow:0 8px 25px rgba(0,0,0,0.2);
-}
-
-.btn-agendar:hover{
-    background:var(--gold-secondary);
-    transform:translateY(-2px);
-    box-shadow:0 12px 30px rgba(0,0,0,0.25);
-}
-
-
-/* frase lado direito */
-.banner-frase{
-    font-size: clamp(24px,2.5vw,30px);
+.banner-texto em {
     font-style: italic;
-    color: #f6eadb;
-    text-align: center;
-    line-height: 1.4;
-    /* background-color: #000000; */
-    width: 400px;
+    color: var(--gold-primary, #D4AF37);
 }
 
-
-
-
-
-
-/* ============================
-      RESPONSIVO
-============================ */
-
-@media (max-width: 900px){
-
-    .banner-conteudo{
-        grid-template-columns: 1fr 1fr;
-        text-align: center;
-        gap: 50px;
-    }
-    
+.banner-texto p {
+    color: rgba(240, 230, 216, 0.9);
+    font-size: 16px;
+    max-width: 440px;
+    margin-bottom: 28px;
+    line-height: 1.7;
 }
 
-
-@media (max-width: 740px){
-
-    .banner-conteudo{
-        grid-template-columns: 1fr;
-        /* grid-template-rows: 1fr 1fr; */
-        gap: 40px;
-        
-    }
-   
-    .banner-texto{
-        align-content: center;
-        justify-content: center;
-        padding: 15px;
-
-    }
-
-    .banner-frase{
-        justify-self: center;
-    }
-
-    .banner-frase::after{
-        content: "";
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        background: rgba(110, 97, 63, 0.45);
-    }
-
-    /* frase */
-    .banner-frase p{
-        position: absolute;
-        bottom: 40%;
-        width: 100%;
-        color: #f5f5f5;
-        font-size: clamp(16px,2vw,20px);
-        font-style: italic;
-
-        z-index: 2;
-    }
-
-    .banner-texto{
-        justify-self: center;
-        max-width: 380px;
-        width: 100%;
-    }
-
-    
+.btn-agendar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    background: #f0e6d8;
+    color: var(--brown-soft, #81765b);
+    border-radius: var(--radius-full, 40px);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
-@media (max-width: 440px){
-
-    .banner-texto{
-        width: 80%;
-        /* padding: px; */
-    }
-
-    .banner-texto{
-        justify-self: center
-    }
-
-    .banner-massoterapia{
-        width: 100%;
-    }
-
+.btn-agendar:hover {
+    background: var(--gold-primary, #D4AF37);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
-
-@media (max-width: 400px){
-
-    .banner-frase{
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .banner-frase img{
-        width: 100%;
-        height: auto;
-    }
-
-    .banner-frase p{
-        left: 0;
-        padding: 0 12px;
-        text-align: center;
-    }
-
-    .banner-texto{
-        max-width: 300px;
-        width: 100%;
-        padding: 10px;
-    }
-
-    .banner-texto h1{
-        font-size: 26px;
-    }
-
-    .btn-agendar{
-        width: 100%;
-        font-size: 14px;
-        padding: 12px 18px;
-    }
-
-}
-
-
-
-
-
-
-
-
 
 /* ============================
       RESPONSIVIDADE
@@ -1192,115 +713,72 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
 
     .introducao,
     .servicos {
-        gap: 32px;
+        gap: 40px;
     }
 
     .nossos-servicos {
-        padding: 16px;
+        padding: 20px;
     }
 
     .nossos-servicos h1,
     .nossos-servicos h2 {
-        font-size: 36px;
-        margin-bottom: 18px;
-    }
-
-    .text-center h2 {
-        font-size: 40px;
-    }
-
-    .introducao-image {
-        min-height: 370px;
+        font-size: clamp(26px, 3vw, 36px);
     }
 }
 
 @media (max-width: 1024px) {
-    .body_container{
-        background-attachment: scroll;
-    }
-
     .body_container {
-        height: 100vh;
-        min-height: 100svh;
+        background-attachment: scroll;
         background-position: 68% center;
     }
 
     .hero-overlay {
-        width: min(980px, 92vw);
+        width: min(900px, 92vw);
         margin-top: 56px;
-        padding: 24px 12px;
+        padding: 24px 16px;
     }
 
     .hero-title {
-        font-size: clamp(34px, 8.2vw, 58px);
-        line-height: 1.08;
+        font-size: clamp(32px, 8vw, 52px);
     }
 
     .hero-entrelinha {
         font-size: clamp(12px, 2.2vw, 18px);
-        letter-spacing: 1.4px;
-        margin: -8px 0 10px;
+        margin: -4px 0 10px;
     }
 
     .hero-subtitle {
-        max-width: 860px;
-        font-size: clamp(17px, 3.4vw, 25px);
-        margin: 8px auto 22px;
+        font-size: clamp(16px, 3.2vw, 22px);
+        margin: 10px auto 24px;
     }
 
     .hero-cta-whatsapp {
-        font-size: clamp(16px, 2.7vw, 24px);
-        padding: 12px 24px;
-    }
-
-    .hero-address {
-        font-size: clamp(15px, 2.2vw, 22px);
-        margin-top: 14px;
+        padding: 14px 28px;
+        font-size: clamp(16px, 2.5vw, 20px);
     }
 
     .introducao,
     .servicos,
-    .container-form,
     .central-container-massoterapeuta,
     .video-local-center,
     .localizacao-center {
         grid-template-columns: 1fr;
-        gap: 36px;
+        gap: 32px;
     }
 
     .container-nossos-servicos {
-        padding-top: 48px;
-        padding-bottom: 48px;
+        padding: 56px 5%;
     }
 
     .servicos {
-        max-width: 700px;
+        max-width: 680px;
         margin: 0 auto;
-        background: #FFFFFF;
-        border: 1px solid rgba(212, 175, 55, 0.16);
-        border-radius: 20px;
-        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+        background: var(--bg-white, #FFFFFF);
+        border: 1px solid var(--gold-border, rgba(212, 175, 55, 0.16));
+        border-radius: var(--radius-lg, 20px);
+        box-shadow: var(--shadow-md, 0 14px 40px rgba(0, 0, 0, 0.08));
         overflow: hidden;
         gap: 0;
-    }
-
-    .central-container-massoterapeuta{
-        max-width: 700px;
-        margin: 0 auto;
-        background: transparent;
-        border: 1px solid rgba(212, 175, 55, 0.16);
-        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
-        overflow: hidden;
-        gap: 0;
-        padding: 0;
-    }
-
-    .massoterapeuta-image-wrap{
-        border-radius: 0;
-    }
-
-    .massoterapeuta-content{
-        padding: 32px 22px;
     }
 
     .servicos > .servicos-image {
@@ -1316,169 +794,134 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
         padding: 28px 24px;
     }
 
-    .introducao > img,
-    .servicos > img {
-        width: 100%;
-        max-height: 520px;
-        object-fit: cover;
-        display: block;
-    }
-
-    .nossos-servicos {
-        text-align: center;
-        padding: 6px;
+    .central-container-massoterapeuta {
+        max-width: 680px;
+        margin: 0 auto;
+        border: 1px solid var(--gold-border, rgba(212, 175, 55, 0.16));
+        box-shadow: var(--shadow-md, 0 14px 40px rgba(0, 0, 0, 0.08));
+        overflow: hidden;
+        gap: 0;
+        padding: 0;
     }
 
     .massoterapeuta-image-wrap {
-        min-height: 460px;
+        border-radius: 0;
+        min-height: 380px;
     }
 
-    .container-massoterapeuta{
-        padding: 20px;
+    .massoterapeuta-content {
+        padding: 32px 24px;
     }
 
-
-
-    .massoterapeuta-content h2 {
-        font-size: 34px;
+    .container-massoterapeuta {
+        padding: 32px 5%;
     }
 
-    .container-video-local {
-        padding-top: 72px;
-        padding-bottom: 72px;
+    .container-video-local,
+    .container-localizacao {
+        padding: 72px 5%;
     }
 
     .video-local-texto h2 {
-        font-size: 36px;
-    }
-
-    .container-localizacao {
-        padding-top: 72px;
-        padding-bottom: 72px;
+        font-size: clamp(26px, 4vw, 36px);
     }
 
     .localizacao-texto h2 {
-        font-size: 34px;
+        font-size: clamp(26px, 4vw, 34px);
     }
 
     .localizacao-mapa iframe {
-        height: 360px;
+        height: 340px;
     }
 
     .introducao-image {
-        max-height: 200px;
+        max-height: 320px;
+    }
+
+    .container-imagem {
+        height: 280px;
+        background-attachment: scroll;
+    }
+
+    .banner-conteudo {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
     }
 }
 
 @media (max-width: 768px) {
     .body_container {
-        height: 100vh;
-        min-height: 100svh;
         background-position: 74% center;
     }
 
     .hero-overlay {
-        width: min(680px, 94vw);
-        margin: 0 auto;
+        width: min(640px, 94vw);
         margin-top: 48px;
-        padding: 20px 8px;
+        padding: 20px 12px;
     }
 
     .hero-title {
-        font-size: clamp(28px, 8.8vw, 42px);
+        font-size: clamp(26px, 8.5vw, 38px);
         margin-bottom: 10px;
     }
 
     .hero-entrelinha {
-        margin: -2px 0 10px;
-        font-size: clamp(12px, 3.2vw, 16px);
-        letter-spacing: 1px;
+        margin: 0 0 10px;
+        font-size: clamp(11px, 3vw, 15px);
     }
 
     .hero-subtitle {
-        font-size: clamp(16px, 5.4vw, 24px);
-        line-height: 1.32;
-        margin: 6px auto 16px;
+        font-size: clamp(15px, 4.8vw, 20px);
+        margin: 8px auto 20px;
     }
 
     .hero-cta-whatsapp {
-        width: min(92vw, 340px);
-        padding: 11px 16px;
-        font-size: 22px;
+        width: min(90vw, 320px);
+        padding: 14px 20px;
+        font-size: 18px;
     }
 
     .hero-address {
-        margin-top: 10px;
-        font-size: clamp(14px, 3.8vw, 18px);
+        margin-top: 14px;
+        font-size: clamp(14px, 3.5vw, 17px);
     }
 
     .introducao-container,
     .container-nossos-servicos,
-    .container-contato,
     .container-massoterapeuta,
     .container-video-local,
     .container-localizacao {
-        padding-top: 72px;
-        padding-bottom: 72px;
+        padding: 60px 5%;
     }
 
     .text-center h2,
     .nossos-servicos h1,
-    .nossos-servicos h2,
-    .text-contato h2 {
-        font-size: 34px;
-    }
-
-    .text-center p,
-    .nossos-servicos p {
-        font-size: 16px;
+    .nossos-servicos h2 {
+        font-size: clamp(26px, 6vw, 32px);
     }
 
     .container-imagem {
-        height: 280px;
-        background-size: 100% 280px;
-        background-position: center;
-        /* background-repeat: no-repeat; */
-    }
-
-    .message-form,
-    .dados-form {
-        padding: 28px 20px;
-    }
-
-    .central-container-massoterapeuta {
-        /* padding: 18px; */
-        gap: 24px;
+        height: 240px;
     }
 
     .massoterapeuta-image-wrap {
         min-height: 300px;
     }
 
-
-    .massoterapeuta-content{
+    .massoterapeuta-content {
         display: flex;
         flex-direction: column;
         align-items: center;
-    }
-    .massoterapeuta-content h2 {
-        font-size: 30px;
+        text-align: center;
     }
 
-    .massoterapeuta-kicker{
-        align-self: flex-start;
+    .massoterapeuta-kicker {
+        align-self: center;
     }
 
-    .massoterapeuta-content p {
-        font-size: 16px;
-    }
-
-    .massoterapeuta-cta{
+    .massoterapeuta-cta {
         width: 80%;
-    }
-
-    .massoterapeuta-highlights {
-        margin-top: 20px;
+        text-align: center;
     }
 
     .massoterapeuta-highlights span {
@@ -1486,62 +929,126 @@ box-shadow:0 14px 40px rgba(0,0,0,0.35);
         text-align: center;
     }
 
-    .video-local-center {
-        gap: 24px;
-    }
-
-    .video-local-texto h2 {
-        font-size: 30px;
-    }
-
-    .video-local-texto p {
-        font-size: 16px;
-    }
-
     .video-local-player {
         padding: 8px;
     }
 
-    .localizacao-texto h2 {
-        font-size: 30px;
-    }
-
-    .localizacao-texto p {
-        font-size: 16px;
-    }
-
     .localizacao-mapa iframe {
-        height: 300px;
+        height: 280px;
     }
 
-    
+    .banner-conteudo {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        text-align: center;
+    }
+
+    .banner-frase {
+        justify-self: center;
+    }
+
+    .banner-texto {
+        justify-self: center;
+        max-width: 400px;
+        padding: 0 16px;
+    }
 }
 
 @media (max-width: 480px) {
     .body_container {
-        height: 100vh;
-        min-height: 100svh;
         background-position: 75% center;
     }
 
     .hero-overlay {
-        margin-top: 34px;
+        margin-top: 36px;
     }
 
     .hero-title {
-        font-size: clamp(24px, 9.5vw, 34px);
+        font-size: clamp(22px, 9vw, 32px);
     }
 
     .hero-subtitle {
-        font-size: clamp(14px, 5.8vw, 18px);
+        font-size: clamp(14px, 5.5vw, 17px);
     }
 
     .hero-cta-whatsapp {
-        font-size: 19px;
+        font-size: 16px;
+        padding: 12px 20px;
     }
 
     .introducao-image {
-        min-height: 250px;
-        
+        min-height: 220px;
+    }
+
+    .text-center a {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .banner-frase {
+        max-width: 300px;
+    }
+
+    .banner-frase img {
+        height: auto;
+        aspect-ratio: 3/4;
+    }
+
+    .banner-frase p {
+        left: 0;
+        right: 0;
+        padding: 0 16px;
+        text-align: center;
+    }
+
+    .banner-texto {
+        max-width: 300px;
+        padding: 0 12px;
+    }
+
+    .banner-texto h1 {
+        font-size: 24px;
+    }
+
+    .btn-agendar {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+}
+
+/* Carousel responsive */
+@media (max-width: 900px) {
+    .carousel {
+        grid-auto-columns: calc((100% - 1rem) / 2);
+    }
+
+    .carousel-btn {
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 500px) {
+    .carousel {
+        grid-auto-columns: 85%;
+        gap: 0.75rem;
+    }
+
+    .carousel-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 14px;
+    }
+}
+
+/* iOS parallax fix */
+@supports (-webkit-touch-callout: none) {
+    .body_container,
+    .container-imagem {
+        background-attachment: scroll;
     }
 }
