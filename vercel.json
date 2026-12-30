@@ -1,5 +1,19 @@
 {
-  "routes": [
-    { "src": "/", "dest": "/pages/home.html" }
+  "redirects": [
+    {
+      "source": "/pages/home.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/faciais/lipo-de-papada.html",
+      "destination": "/pages/faciais.html",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }

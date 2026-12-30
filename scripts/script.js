@@ -58,7 +58,6 @@ document.getElementById("contact_form").addEventListener("submit", function(even
         submitButton.disabled = false
     })
 
-    console.log(formData)
 
 })
 
